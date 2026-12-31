@@ -6,7 +6,7 @@ My name is Tajib, and I'm a passionate engineer who loves building things
 const tajib_smajlovic = {
     location: "Sarajevo, Bosnia and Herzegovina",
     roles: ["senior software engineer", "ai engineer", "tech lead"],
-    languages: ["javascript", "typescript", "c#", "python", "go", "clojure", "r"],
+    languages: ["javascript", "typescript", "c#", "python", "go", "rust", "clojure", "r"],
     interested_in: [
         "web development",
         "mobile development",
@@ -24,12 +24,12 @@ const tajib_smajlovic = {
         backend: {
             runtimes: ["node.js", ".net"],
             frameworks: ["express", "hono", "asp.net core"],
-            apis: ["graphql"],
+            apis: ["rest", "graphql"],
             realtime: ["websocket"],
             orm: ["prisma", "sequelize", "entity framework core"]
         },
         ai: {
-            patterns: ["retrieval-augmented generation (rag)", "ai agents", "agentic workflows"],
+            patterns: ["rag", "ai agents", "agentic workflows"],
             engineering: ["prompt engineering", "context engineering"],
             protocols: ["mcp"],
             tooling: ["mcp ui"],
